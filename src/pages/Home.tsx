@@ -293,7 +293,7 @@ export default function Home() {
               {/* Profile Image */}
               <div className="relative z-10 h-[430px] w-full">
                 <img
-                  src="/images/adi.png"
+                  src="./images/adi.png"
                   alt="Profile"
                   className="h-full w-full origin-bottom scale-125 object-contain object-bottom drop-shadow-2xl"
                 />
